@@ -8,6 +8,9 @@ SafariZoneArea1_MapScripts:
 SafariZoneArea1Lemonade:
 	itemball LEMONADE
 
+	text "oooh!"
+	done
+
 SafariZoneArea1MiracleSeed:
 	itemball MIRACLE_SEED
 	
@@ -19,6 +22,9 @@ SafariZoneArea1RestHouseSign:
 
 SafariZoneArea1Sign:
 	jumptext SafariZoneArea1SignText
+	
+	 text "is this thing on?"
+	 done
 
 SafariZoneArea1TrainerTipsSign:
 	jumptext SafariZoneArea1TrainerTipsText

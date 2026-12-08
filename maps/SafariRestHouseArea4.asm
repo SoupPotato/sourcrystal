@@ -38,7 +38,9 @@ SafariRestHouseArea4CooltrainerMScript_Text:
 	
 	para "It was difficult"
 	line "finding one, but"
-	cont "it was worth it."
+	cont "it was worth it"
+
+	para "right now..."
 	done
 
 SafariRestHouseArea4Bookshelf:

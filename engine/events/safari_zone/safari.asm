@@ -5,8 +5,10 @@ GiveSafariBalls:
 	ld [wSafariTimeRemaining + 1], a
 	ld a, HIGH(200)
 	ld [wSafariTimeRemaining + 2], a
-	ld a, LOW(500)
+	ld a, LOW(200)
 	ld [wSafariTimeRemaining + 3], a
+	ld a, LOW(500)
+	ld [wSafariTimeRemaining + 4], a
 	ret 
 
 SafariZoneBattleScript::

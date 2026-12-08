@@ -17,6 +17,11 @@ SafariZoneEntranceNoop1Scene:
 LeaveSafariEarly:
 	sdefer .LeavingSafariEarly
 
+GiveSafariBalls:
+	
+	ret .hiddenitem
+
+
 .SafariIsRunning: ; unreferenced
 	setscene SCENE_SAFARI_ZONE_ENTRANCE_LEAVE_SAFARI_EARLY
 	endcallback

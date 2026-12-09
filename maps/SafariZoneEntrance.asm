@@ -28,7 +28,7 @@ GiveSafariBalls:
 	ld a [hiddenitem]
 	ret .hiddenitem
 	xor a
-	endcallback
+	end
 
 
 .SafariIsRunning: ; unreferenced

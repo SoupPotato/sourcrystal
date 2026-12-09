@@ -20,6 +20,7 @@ SafariZoneArea1MiracleSeed:
 SafariZoneArea1HiddenSilverLeaf:
 	hiddenitem SILVER_LEAF, EVENT_SAFARI_ZONE_AREA_1_HIDDEN_SILVER_LEAF
 	text "?"
+	line "what?"
 	done
 
 SafariZoneArea1RestHouseSign:

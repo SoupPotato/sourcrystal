@@ -27,6 +27,7 @@ GiveSafariBalls:
 	sdefer .hiddenitem
 	ld a [hiddenitem]
 	ret .hiddenitem
+	xor a
 	endcallback
 
 

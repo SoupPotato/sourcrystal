@@ -9,7 +9,8 @@ GiveSafariBalls:
 	ld [wSafariTimeRemaining + 3], a
 	ld a, LOW(500)
 	ld [wSafariTimeRemaining + 4], a
-	ret 
+	ret .SafariIsRunning
+	endcallback
 
 SafariZoneBattleScript::
 	writecode VAR_BATTLETYPE, BATTLETYPE_SAFARI

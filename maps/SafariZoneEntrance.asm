@@ -19,7 +19,10 @@ LeaveSafariEarly:
 
 GiveSafariBalls:
 	
+	sdefer .hiddenitem
+	ld a [hiddenitem]
 	ret .hiddenitem
+	endcallback
 
 
 .SafariIsRunning: ; unreferenced

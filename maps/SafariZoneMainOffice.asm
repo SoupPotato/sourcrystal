@@ -28,6 +28,7 @@ SafariZoneMainOfficeWorker2Script:
 	end
 
 SafariZonePikachu:
+    ; ----unused
      faceplayer
 	 cry PIKACHU
 	 text "pi pi."

@@ -39,7 +39,7 @@ SafariZoneArea1RestHouseSignText:
 
 SafariZoneArea1SignText:
 	text "AREA1 - PLAINS"
-	line "WEST: AREA 2"
+	line "> WEST: AREA 2"
 	done
 
 SafariZoneArea1TrainerTipsText:

@@ -2,6 +2,7 @@
 	const SAFARI_ZONE_MAIN_OFFICE_OFFICER_1
 	const SAFARI_ZONE_MAIN_OFFICE_OFFICER_2
 	const SAFARI_ZONE_MAIN_OFFICE_CLERK
+	const SAFARI_ZONE_PIKACHU
 
 
 SafariZoneMainOffice_MapScripts:
@@ -26,6 +27,9 @@ SafariZoneMainOfficeWorker2Script:
 	turnobject SAFARI_ZONE_MAIN_OFFICE_OFFICER_2, UP
 	end
 
+SafariZonePikachu:
+     faceplayer
+	 cry PIKACHU
 SafariZoneMainOfficeClerkScript:
 	faceplayer
 	opentext

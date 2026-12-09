@@ -23,10 +23,12 @@ SafariZoneBattleScript::
 
 def_warden_mud::
     
+	;  --- warden not mud
 	ld [def_warden_mud], a
 	ld a, LOW(150)
 	ld [def_warden_mud + 1], a
 	ld a, HIGH(30)
+	end
 
 
 SafariZoneGameOverScript::

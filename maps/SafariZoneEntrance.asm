@@ -17,6 +17,11 @@ SafariZoneEntranceNoop1Scene:
 LeaveSafariEarly:
 	sdefer .LeavingSafariEarly
 
+SafariZoneArea1RestHouseSignText:
+    ld b [SafariZoneArea1Sign]
+	xor b
+    end
+
 GiveSafariBalls:
 	
 	sdefer .hiddenitem

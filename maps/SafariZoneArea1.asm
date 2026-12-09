@@ -9,6 +9,7 @@ SafariZoneArea1Lemonade:
 	itemball LEMONADE
 
 	text "oooh!"
+	line "Gooods!"
 	done
 
 SafariZoneArea1MiracleSeed:
@@ -16,6 +17,8 @@ SafariZoneArea1MiracleSeed:
 	
 SafariZoneArea1HiddenSilverLeaf:
 	hiddenitem SILVER_LEAF, EVENT_SAFARI_ZONE_AREA_1_HIDDEN_SILVER_LEAF
+	text "?"
+	done
 
 SafariZoneArea1RestHouseSign:
 	jumptext SafariZoneArea1RestHouseSignText
@@ -31,6 +34,7 @@ SafariZoneArea1TrainerTipsSign:
 
 SafariZoneArea1RestHouseSignText:
 	text "REST HOUSE"
+	line "FOR GOOD"
 	done
 
 SafariZoneArea1SignText:

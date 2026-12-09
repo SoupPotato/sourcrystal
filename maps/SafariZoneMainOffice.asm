@@ -56,15 +56,36 @@ SafariZoneMainOfficeWorker1_Text:
 	line "SAFARI ZONE now!"
 	done
 
-SafariZoneMainOfficeWorker2_Text:
 	text "This controls the"
 	line "SAFARI habitat"
 	cont "systems."
 
 	para "Please, do not"
-	line "touch."
+	line "touch it."
 	done
 
+SafariZoneMainOfficeWorker2_Text:
+	text "SLOWPOKE is very"
+	line "knowledgeable"
+	cont "about #MON!"
+
+	para "Hm… SLOWPOKE?"
+
+	para "Oh that's the"
+	line "nickname we gave"
+	cont "the old WARDEN!"
+
+	para "His son runs the"
+	line "SAFARI ZONE now!"
+	done
+
+	text "This controls the"
+	line "SAFARI habitat"
+	cont "systems."
+
+	para "but me of"
+	line "course!"
+	done
 SafariZoneMainOfficeClerk_Text:
 	text "Welcome to the"
 	line "main office."

@@ -2,13 +2,13 @@ GiveSafariBalls:
 	ld a, 30
 	ld [wSafariBallsRemaining], a
 	ld a, HIGH(500)
-	ld [wSafariTimeRemaining + 1], a
+	ld [wSafariTimeRemaining + 0.25], a
 	ld a, HIGH(200)
-	ld [wSafariTimeRemaining + 2], a
+	ld [wSafariTimeRemaining + 0.5], a
 	ld a, LOW(200)
-	ld [wSafariTimeRemaining + 3], a
+	ld [wSafariTimeRemaining + 1], a
 	ld a, LOW(500)
-	ld [wSafariTimeRemaining + 4], a
+	ld [wSafariTimeRemaining + 1.5], a
 	ret .SafariIsRunning
 	endcallback
 

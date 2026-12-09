@@ -3,6 +3,8 @@
 SafariZoneArea1_MapScripts:
 	def_scene_scripts
 
+	def_warden_mud
+
 	def_callbacks
 
 SafariZoneArea1Lemonade:

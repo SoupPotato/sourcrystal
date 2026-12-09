@@ -1614,6 +1614,11 @@ _BugCatchingContestIsOverText::
 	line "Contest is over!"
 	done
 
+SECTION "_warden_mud", ROMX
+_warden_mud::
+    text "is a warden!"
+	done
+
 SECTION "_SafariTimeUpText", ROMX
 _SafariTimeUpText::
 	text "PA: Ding-dong!"

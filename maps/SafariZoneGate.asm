@@ -17,6 +17,8 @@
 SafariZoneGate_MapScripts:
 	def_scene_scripts
 
+	def def_warden_mud
+
 	def_callbacks
 	callback MAPCALLBACK_NEWMAP, .Flypoint
 

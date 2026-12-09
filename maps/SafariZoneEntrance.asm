@@ -17,6 +17,20 @@ SafariZoneEntranceNoop1Scene:
 LeaveSafariEarly:
 	sdefer .LeavingSafariEarly
 
+SafariZoneArea1RestHouseSignText:
+    ld b [SafariZoneArea1Sign]
+	xor b
+    end
+
+GiveSafariBalls:
+	
+	sdefer .wSafariBallsRemaining
+	ld a [wSafariBallsRemaining]
+	ret .wSafariBallsRemaining
+	xor a
+	end
+
+
 .SafariIsRunning: ; unreferenced
 	setscene SCENE_SAFARI_ZONE_ENTRANCE_LEAVE_SAFARI_EARLY
 	endcallback

@@ -2,10 +2,15 @@ GiveSafariBalls:
 	ld a, 30
 	ld [wSafariBallsRemaining], a
 	ld a, HIGH(500)
-	ld [wSafariTimeRemaining], a
-	ld a, LOW(500)
+	ld [wSafariTimeRemaining + 0.25], a
+	ld a, HIGH(200)
+	ld [wSafariTimeRemaining + 0.5], a
+	ld a, LOW(200)
 	ld [wSafariTimeRemaining + 1], a
-	ret 
+	ld a, LOW(500)
+	ld [wSafariTimeRemaining + 1.5], a
+	ret .SafariIsRunning
+	endcallback
 
 SafariZoneBattleScript::
 	writecode VAR_BATTLETYPE, BATTLETYPE_SAFARI
@@ -15,6 +20,13 @@ SafariZoneBattleScript::
 	copybytetovar wSafariBallsRemaining
 	iffalse SafariZoneOutOfBallsScript
 	end
+
+def_warden_mud::
+    
+	;  text: [is a warden!]
+	text_jump _warden_mud
+	db "@"
+
 
 SafariZoneGameOverScript::
 	playmusic MUSIC_NONE

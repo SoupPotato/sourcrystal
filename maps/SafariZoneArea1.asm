@@ -3,33 +3,46 @@
 SafariZoneArea1_MapScripts:
 	def_scene_scripts
 
+	def_warden_mud
+
 	def_callbacks
 
 SafariZoneArea1Lemonade:
 	itemball LEMONADE
+
+	text "oooh!"
+	line "Gooods!"
+	done
 
 SafariZoneArea1MiracleSeed:
 	itemball MIRACLE_SEED
 	
 SafariZoneArea1HiddenSilverLeaf:
 	hiddenitem SILVER_LEAF, EVENT_SAFARI_ZONE_AREA_1_HIDDEN_SILVER_LEAF
+	text "?"
+	line "what?"
+	done
 
 SafariZoneArea1RestHouseSign:
 	jumptext SafariZoneArea1RestHouseSignText
 
 SafariZoneArea1Sign:
 	jumptext SafariZoneArea1SignText
+	
+	 text "is this thing on?"
+	 done
 
 SafariZoneArea1TrainerTipsSign:
 	jumptext SafariZoneArea1TrainerTipsText
 
 SafariZoneArea1RestHouseSignText:
 	text "REST HOUSE"
+	line "FOR GOOD"
 	done
 
 SafariZoneArea1SignText:
 	text "AREA1 - PLAINS"
-	line "WEST: AREA 2"
+	line "> WEST: AREA 2"
 	done
 
 SafariZoneArea1TrainerTipsText:

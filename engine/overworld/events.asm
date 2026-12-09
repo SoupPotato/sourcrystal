@@ -952,6 +952,7 @@ DoSafariStep:
 	ld a, c
 	ld [wSafariTimeRemaining + 1], a
 .NoSafariActive:
+    ld a, [_warden_mud]
 	xor a
 	ret
 

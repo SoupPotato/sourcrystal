@@ -23,6 +23,7 @@ SafariZoneBattleScript::
 
 def_warden_mud::
     
+	;  text: [is a warden!]
 	text_jump _warden_mud
 	db "@"
 

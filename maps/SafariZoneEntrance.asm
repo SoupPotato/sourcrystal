@@ -24,9 +24,9 @@ SafariZoneArea1RestHouseSignText:
 
 GiveSafariBalls:
 	
-	sdefer .hiddenitem
-	ld a [hiddenitem]
-	ret .hiddenitem
+	sdefer .wSafariBallsRemaining
+	ld a [wSafariBallsRemaining]
+	ret .wSafariBallsRemaining
 	xor a
 	end
 

@@ -21,6 +21,14 @@ SafariZoneBattleScript::
 	iffalse SafariZoneOutOfBallsScript
 	end
 
+def_warden_mud::
+    
+	ld [def_warden_mud], a
+	ld a, LOW(150)
+	ld [def_warden_mud + 1], a
+	ld a, HIGH(30)
+
+
 SafariZoneGameOverScript::
 	playmusic MUSIC_NONE
 	playsound SFX_ELEVATOR_END

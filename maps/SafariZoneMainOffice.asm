@@ -30,6 +30,8 @@ SafariZoneMainOfficeWorker2Script:
 SafariZonePikachu:
      faceplayer
 	 cry PIKACHU
+	 text "pi pi."
+	 done
 SafariZoneMainOfficeClerkScript:
 	faceplayer
 	opentext
